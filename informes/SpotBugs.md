@@ -9,7 +9,7 @@ El plugin ya venía declarado en el POM padre (`mybatis-parent`), pero configura
 
 | Parámetro | Valor en `mybatis-parent` | Valor en este proyecto | Motivo |
 |---|---|---|---|
-| `visitors` | `FindDeadLocalStores,UnreadFields` | *(todos)* | El padre solo ejecutaba 2 detectores de los más de 400 que tiene SpotBugs |
+| `visitors` | `FindDeadLocalStores,UnreadFields` | *(todos)* | El padre solo ejecutaba 2 detectores de los más de 190 que tiene SpotBugs |
 | `threshold` | `High` | `Low` | Mostrar también los avisos de confianza media y baja |
 | `effort` | `Max` | `Max` | Análisis más profundo |
 | `failOnError` | `true` | `false` | Que los avisos no rompan el build |
