@@ -24,7 +24,7 @@ pom.xml
 Las reglas de ArchUnit se encuentran definidas en:
 
 ```text
-src/test/java/org/mybatis/jpetstore/ArchitectureTest.java
+src/test/java/org/mybatis/jpetstore/architecture/ArchitectureTest.java
 ```
 
 Se analizan todas las clases del paquete `org.mybatis.jpetstore`, excluyendo las clases de test
@@ -59,8 +59,8 @@ Al ser tests de JUnit, también se ejecutan junto con el resto de pruebas del pr
 El resultado de la ejecución se genera en:
 
 ```text
-target/surefire-reports/TEST-org.mybatis.jpetstore.ArchitectureTest.xml
-target/surefire-reports/org.mybatis.jpetstore.ArchitectureTest.txt
+target/surefire-reports/TEST-org.mybatis.jpetstore.architecture.ArchitectureTest.xml
+target/surefire-reports/org.mybatis.jpetstore.architecture.ArchitectureTest.txt
 ```
 
 Si alguna regla se incumple, el test falla e indica la clase y la dependencia que la viola.
