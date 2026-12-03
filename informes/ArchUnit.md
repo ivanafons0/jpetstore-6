@@ -263,8 +263,7 @@ Las reglas más específicas encontraron **3 problemas**, documentados como issu
   funciona con los dos; se comprobó con ambos compiladores.
 
 * **`noCycles` solo detecta ciclos entre paquetes de primer nivel**, no dentro de un mismo paquete (por ejemplo,
-  entre `CatalogService` y `OrderService`). Se comprobó aparte que actualmente no hay ciclos entre clases, pero la
-  regla no lo vigila.
+  entre `CatalogService` y `OrderService`).
 
 * **No sustituye a las pruebas funcionales.** ArchUnit comprueba la estructura del código, no su comportamiento:
   una aplicación puede respetar todas las reglas y tener errores de lógica.
